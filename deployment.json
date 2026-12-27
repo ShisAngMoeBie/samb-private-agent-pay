@@ -1,0 +1,9 @@
+{
+  "contract": "0x144f9B4CB51C228047bD37e1384B897753428CC2",
+  "deploy_tx": "0x31ebced861d57f2453055c327c84b766b7c1fad462b18bf7ad2cc10aed8b53ae",
+  "register_tx": "0x1ace1a510fc99dd7e091a51445d0abb959028fce1e228908ce0e4e6401e1f086",
+  "sender": "0x2b6AD79Ee4B2c6158Eed275E0B7eb4FfD3884aF7",
+  "balance_before": 0.0998949712,
+  "balance_after": 0.0998905127,
+  "chainId": 97
+}
